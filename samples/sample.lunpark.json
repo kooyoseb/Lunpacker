@@ -1,0 +1,12 @@
+{
+  "format": "Lunpark",
+  "version": 1,
+  "locales": {
+    "ko_kr": {
+      "3234": "안녕하세요, Lunpacker!"
+    },
+    "en_us": {
+      "3234": "Hello from Lunpacker!"
+    }
+  }
+}
