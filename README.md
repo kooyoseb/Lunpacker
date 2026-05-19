@@ -2,6 +2,8 @@
 
 Lunpacker is a language-pack SDK for encrypted `.Lunpark` files.
 
+https://www.nuget.org/packages/Lunpacker/0.1.0
+
 Current layout:
 
 ```text
